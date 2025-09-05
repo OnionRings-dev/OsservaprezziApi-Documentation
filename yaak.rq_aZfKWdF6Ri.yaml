@@ -1,0 +1,32 @@
+type: http_request
+model: http_request
+id: rq_aZfKWdF6Ri
+createdAt: 2025-08-03T11:08:29.757401
+updatedAt: 2025-09-05T10:33:15.445306
+workspaceId: wk_Szzvic7Qyk
+folderId: null
+authentication: {}
+authenticationType: null
+body:
+  text: |-
+    {
+      "points":[
+        {
+          "lat":45.490995903359355,
+          "lng":9.298735151809034
+        }
+      ],
+      "radius":5
+    }
+bodyType: application/json
+description: ''
+headers:
+- enabled: true
+  name: Content-Type
+  value: application/json
+  id: qUHiQQExIP
+method: POST
+name: ''
+sortPriority: -0.0001
+url: https://carburanti.mise.gov.it/ospzApi/search/zone
+urlParameters: []

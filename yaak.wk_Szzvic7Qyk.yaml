@@ -1,0 +1,14 @@
+type: workspace
+model: workspace
+id: wk_Szzvic7Qyk
+createdAt: 2025-08-03T10:26:46.985187
+updatedAt: 2025-08-03T10:26:46.985188
+authentication: {}
+authenticationType: null
+description: ''
+headers: []
+name: OsservaPrezzi
+encryptionKeyChallenge: null
+settingValidateCertificates: true
+settingFollowRedirects: true
+settingRequestTimeout: 0
